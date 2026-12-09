@@ -1,7 +1,23 @@
 {
   "username": "rtbrok",
-  "updated_at": "2026-12-09T00:01:03+00:00",
+  "updated_at": "2026-12-09T17:01:17+00:00",
   "posts": [
+    {
+      "id": "DgtaAq7Ij5H",
+      "caption": "| El Séptimo | #jorgemarin | 29 x 18 x 12 cm | Bronce (con base negra integrada) | pieza firmada y certificada, disponible a reserva de confirmación. |",
+      "timestamp": "2026-12-09T01:32:29+00:00",
+      "permalink": "https://www.instagram.com/p/DgtaAq7Ij5H/",
+      "is_video": false,
+      "image": "img/DgtaAq7Ij5H.jpg"
+    },
+    {
+      "id": "DgtQuRDo5Kj",
+      "caption": "| Frente a frente | #rafaelcoronel | 74 x 94 cm | Serigrafía (Après Mort, firmada en plancha) | obra certificada (Après Mort), disponible a reserva de confirmación. |",
+      "timestamp": "2026-12-09T00:11:20+00:00",
+      "permalink": "https://www.instagram.com/p/DgtQuRDo5Kj/",
+      "is_video": false,
+      "image": "img/DgtQuRDo5Kj.jpg"
+    },
     {
       "id": "DgtG3aMIqSB",
       "caption": "| Cosmic Wind | #leonardonierman | Sin papel: 28.7 x 22.9 cm / Con papel: 38.9 x 33 cm | Litografía-serigrafía (Edición limitada de 1000) | pieza firmada y certificada, disponible a reserva de confirmación. |",
@@ -65,22 +81,6 @@
       "permalink": "https://www.instagram.com/p/DgTaudEmeEb/",
       "is_video": false,
       "image": "img/DgTaudEmeEb.jpg"
-    },
-    {
-      "id": "DgMGkfXkcgB",
-      "caption": "| La Caricia | #salvadorjaramillo | 42 x 43 x 39 cm | Bronce a la cera perdida | pieza firmada y certificada, disponible a reserva de confirmación.",
-      "timestamp": "2026-11-26T03:07:36+00:00",
-      "permalink": "https://www.instagram.com/p/DgMGkfXkcgB/",
-      "is_video": false,
-      "image": "img/DgMGkfXkcgB.jpg"
-    },
-    {
-      "id": "DgER3f_kS6l",
-      "caption": "| Ab Eo Quod | #leonoracarrington | 100 x 85 cm | Litografía | pieza firmada y certificada, disponible a reserva de confirmación. |",
-      "timestamp": "2026-11-23T02:12:24+00:00",
-      "permalink": "https://www.instagram.com/p/DgER3f_kS6l/",
-      "is_video": false,
-      "image": "img/DgER3f_kS6l.jpg"
     }
   ]
 }
